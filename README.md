@@ -153,13 +153,3 @@ What a decision-maker could investigate or consider next:
 - **Ship dates.** Eight lines have a ship date before the order date. They were kept because ship date is not used.
 - **Not covered:** returns, shipping and operating costs, customer lifetime value, and any forecast.
 
----
-
-## Repository contents
-
-```
-├── README.md
-├── Superstore_Findings.pbix        Power BI dashboard
-├── data/Superstore_Project.xlsx    Raw_Data, Clean_Data, Excluded_Rows, 7 PivotTables, Summary, Change_Log
-└── images/                         Add your dashboard screenshot here
-```
